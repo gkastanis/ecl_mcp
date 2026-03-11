@@ -5,7 +5,7 @@
 
 set -e
 
-ECL_VERSION="4.11.1"
+ECL_VERSION="5.0.0-alpha.22.4"
 BASE_URL="https://cdn1.fpfis.tech.ec.europa.eu/ecl/v${ECL_VERSION}/ec"
 
 echo "Downloading ECL v${ECL_VERSION} assets..."

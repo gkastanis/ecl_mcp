@@ -1,26 +1,27 @@
 {
-  "name": "ecl_mcp",
-  "version": "1.0.0",
-  "description": "",
+  "name": "ecl_mcp_v5",
+  "version": "5.0.0",
+  "description": "ECL v5 MCP Server - Europa Component Library documentation for AI agents",
   "main": "index.js",
   "bin": {
     "ecl-mcp": "./index.js"
   },
   "scripts": {
+    "crawl": "node crawl.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/brownrl/ecl_mcp.git"
+    "url": "git+https://github.com/gkastanis/ecl_mcp.git"
   },
-  "keywords": [],
+  "keywords": ["ecl", "europa", "component-library", "mcp", "v5"],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/brownrl/ecl_mcp/issues"
+    "url": "https://github.com/gkastanis/ecl_mcp/issues"
   },
-  "homepage": "https://github.com/brownrl/ecl_mcp#readme",
+  "homepage": "https://github.com/gkastanis/ecl_mcp#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.22.0",
     "sqlite3": "^5.1.7"
